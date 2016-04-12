@@ -11,3 +11,6 @@
 `Map<String, String> headers = RequestContext.get("headers");`
 
 `String requestId = headers.get("X-Request-Id");`
+
+3. Service clients runtime and generation are separated as two modules so that applications don't get generation dependencies in their runtime. Mvn application archetype to create service client is updated with this change. Existing service clients have to make [similar changes](https://github.com/flipkart-incubator/Poseidon/commit/81eba5d418d91c8084f7327fbdf9ea3d852f6467#diff-474c9341ce7aa9990846683352e57dec).
+
