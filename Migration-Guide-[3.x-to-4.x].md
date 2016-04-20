@@ -12,7 +12,7 @@
 
 4. **getRewriteFilePath()** method of the **Configuration** class is now optional, it may return null if there are no url paths to be rewritten.
 
-5. **getAttribute()** method of Requests (**PoseidonRequest **& **DataSourceRequest**) and **get()** method of **RequestContext** now support generic types and no longer return Object class. For example, Storing the result of one of these methods into a String object will cause an implicit cast to String.
+5. **getAttribute()** method of Requests (**PoseidonRequest** & **DataSourceRequest**) and **get()** method of **RequestContext** now support generic types and no longer return Object class. For example, Storing the result of one of these methods into a String object will cause an implicit cast to String.
 
 6. **DataType** is no longer **Identifiable**, therefore any sub classes will have to remove the overridden methods **getId()** and **getName()**
  
