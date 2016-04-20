@@ -11,4 +11,8 @@
 3. Service clients runtime and generation are separated as two modules so that applications don't get generation dependencies in their runtime. Mvn application archetype to create service client is updated with this change. Existing service clients have to make [similar changes](https://github.com/flipkart-incubator/Poseidon/commit/81eba5d418d91c8084f7327fbdf9ea3d852f6467#diff-474c9341ce7aa9990846683352e57dec).
 
 4. **getRewriteFilePath()** method of the **Configuration** class is now optional, it may return null if there are no url paths to be rewritten.
+
+5. **getAttribute()** method of Requests (**PoseidonRequest **& **DataSourceRequest**) and **get()** method of **RequestContext** now support generic types and no longer return Object class. For example, Storing the result of one of these methods into a String object will cause an implicit cast to String.
+
+6. **DataType** is no longer **Identifiable**, therefore any sub classes will have to remove the overridden methods **getId()** and **getName()**
  
