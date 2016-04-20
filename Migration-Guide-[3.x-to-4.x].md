@@ -6,10 +6,9 @@
 
   1.2 All the headers will be available in an Immutable Map in **RequestContext**.
 
-2. **RequestId** and **isPerfTest** will no longer be available in **RequestContext** out of the box. If these values are required and have been configured as Headers, then these can be fetched from **RequestContext**. For example:
-`Map<String, String> headers = RequestContext.get("headers");
-String requestId = headers.get("X-Request-Id");`
+2. **RequestId** and **isPerfTest** will no longer be available in **RequestContext** out of the box. If these values are required and have been configured as Headers, then these can be fetched from **RequestContext**. There is a convenience method provided for this in the Headers interface. (**getGlobalHeader(String)**)
 
 3. Service clients runtime and generation are separated as two modules so that applications don't get generation dependencies in their runtime. Mvn application archetype to create service client is updated with this change. Existing service clients have to make [similar changes](https://github.com/flipkart-incubator/Poseidon/commit/81eba5d418d91c8084f7327fbdf9ea3d852f6467#diff-474c9341ce7aa9990846683352e57dec).
- 
 
+4. **getRewriteFilePath()** method of the **Configuration** class is now optional, it may return null if there are no url paths to be rewritten.
+ 
