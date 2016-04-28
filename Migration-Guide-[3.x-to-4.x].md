@@ -15,4 +15,6 @@
 5. **getAttribute()** method of Requests (**PoseidonRequest** & **DataSourceRequest**) and **get()** method of **RequestContext** now support generic types and no longer return Object class. For example, Storing the result of one of these methods into a String object will cause an implicit cast to String.
 
 6. **DataType** is no longer **Identifiable**, therefore any sub classes will have to remove the overridden methods **getId()** and **getName()**
+
+7. While defining an API for your application, **httpMethod** is now a required field.
  
