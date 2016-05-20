@@ -17,4 +17,6 @@
 6. **DataType** is no longer **Identifiable**, therefore any sub classes will have to remove the overridden methods **getId()** and **getName()**
 
 7. While defining an API for your application, **httpMethod** is now a required field.
+
+8. **CallableNameHelper** will now be available only in **com.flipkart.poseidon.helper** package
  
