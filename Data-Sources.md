@@ -16,4 +16,4 @@ As of now, Data Type is written as a simple Java class (POJO).
 
 **Why is a Data Source callable?**
 
-We execute business logic calls in different threads (non request threads) to provide isolation and timeout mechanisms. So for an API request, multiple data sources might get executed (based on call graph defined in API definition files). Given that APIs have timeout and data sources can get executed in parallel, its imperative to execute them in different threads.
+We execute business logic calls in different threads (non request threads) to provide isolation and timeout mechanisms. So for an API request, multiple data sources might get executed (based on call graph defined in API definition files). Given that APIs have timeout and data sources can get executed in parallel, its imperative to execute them in different threads. The framework passes the required context from web server threads to data source threads (including hystrix request context, zipkin request context etc).
