@@ -1,6 +1,6 @@
 **What is a Data Source?**
 
-Data Source is written by application developers where business logic resides (Ex: computing final price of a product after getting price, offers, delivery cost etc from different services in an e-commerce application). A Data Source may call one or more other Data Sources and one or more service clients and should return a Data Type.
+Data Source is a re-usable component that holds a business logic (Ex: computing final price of a product after getting price, offers, delivery cost etc from different services in an e-commerce application). A Data Source may call one or more other Data Sources and one or more service clients and should return a Data Type.
 
 **What is a Data Type?**
 
