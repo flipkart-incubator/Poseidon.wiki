@@ -6,7 +6,7 @@
 
 [Getting Started](https://github.com/flipkart-incubator/Poseidon/wiki/getting-started)
   1. [Service Clients](https://github.com/flipkart-incubator/Poseidon/wiki/Service-Clients)
-  2. Data Sources (WIP)
+  2. [Data Sources](https://github.com/flipkart-incubator/Poseidon/wiki/Data-Sources)
   3. API (WIP)
 
 [Migration Guides](https://github.com/flipkart-incubator/Poseidon/wiki/Migration-Guides)
