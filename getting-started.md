@@ -1,8 +1,9 @@
-# Getting Started
+# Getting Started (WIP)
 
+An application developer has to implement the following components.
 
 [Service Clients](https://github.com/flipkart-incubator/Poseidon/wiki/Service-Clients)
 
-Data Sources (WIP)
+[Data Sources](https://github.com/flipkart-incubator/Poseidon/wiki/Data-Sources)
 
-API (WIP)
+[API](https://github.com/flipkart-incubator/Poseidon/wiki/api)
