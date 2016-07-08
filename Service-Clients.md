@@ -1,4 +1,4 @@
-Why to define service contracts declaratively?
+**Why to define service contracts declaratively?**
 
 Typically in a distributed SOA environment, the service owners provide client libraries for their users which includes data models and methods to make RPC calls (Ex: JSON over HTTP). A few issues with this approach are
 
