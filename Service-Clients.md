@@ -8,9 +8,9 @@ Typically in a distributed SOA environment, the service owners provide client li
 
 In Poseidon, we wanted to have an uniform way of accessing services (at least Http based services for now) and detach the finer design choices or implementation details from the actual service contracts, so that choosing a different encoding and RPC mechanism can be done at a central place.
 
-We also wanted to make service owners to define their contracts explicitly in a centralised place so that it can be put under review by users and other SMEs as well as provide automatic semantic versioning (Ex: if we detect a backward incompatible change in contract including request, response objects, we can bump up major version).
+We also wanted service owners to define their contracts explicitly in a centralised place so that it can be put under review by users and other SMEs as well as provide automatic semantic versioning (Ex: if we detect a backward incompatible change in contract including request, response objects, we can bump up major version).
 
-Hence we decided to declare service client contracts (including request, response objects) in a language neutral way. Poseidon comes with code generator that reads these declarations and generates interfaces, implementations, request and response objects (in Java for now). The generated implementation is highly opinionated (in terms of using Phantom, JSON serialization over HTTP etc) and closed for modifications. Standard customizations including actual end points, concurrency, connection pool size etc can be specified at runtime.
+Hence we decided to declare service client contracts (including request, response objects) in a language neutral way. Poseidon comes with code generator that reads these declarations and generates interfaces, implementations, request and response objects (in Java for now). The generated implementation is highly opinionated (in terms of using Phantom, JSON serialization over HTTP with connection pooling, request caching etc) and closed for modifications. Standard configurations like actual end points, concurrency, connection pool size etc can be specified at runtime.
 
 
  
