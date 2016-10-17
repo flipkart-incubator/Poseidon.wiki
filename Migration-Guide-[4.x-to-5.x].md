@@ -1,7 +1,9 @@
 # Migration Guide - 4.x to 5.x
 
 1. Poseidon 5.x uses log4j2 instead of logback. Hence logging configuration files (for both service and access logs) have to be migrated from logback format to log4j format. A sample access log configuration file can be found [here](https://github.com/flipkart-incubator/Poseidon/blob/master/log4j-access/src/test/resources/log4j-access.xml).
+
  1.1 Configuration:getLogbackAccessPath() is renamed to Configuration::getAccessLogConfigFilePath(). Configuration::isAccessLogEnabled() can be used to enable/disable access log dynamically.
+
  1.2 Exclude all logback from application dependencies as log4j2 replaces logback.
 
 2. To avoid serialization and de-serialization within runtime, TaskHandler's execute() and TaskRequestWrapper's contracts were changed in phantom 3.x. Hence params is a Map<String, Object> instead of Map<String, String>. If there are any custom TaskHandlers written within application, signature has to be changed.
