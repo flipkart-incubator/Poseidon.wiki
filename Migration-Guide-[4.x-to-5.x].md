@@ -13,3 +13,7 @@
  3.1 An upstream service having two endpoints might throw 5xx for one endpoint but not for other endpoint. Hence if both are wrapped in same hystrix command, repeated failures in one API endpoint might result in open circuit for both end points. Hence its imperative to wrap these two calls in different hystrix commands. Basically define two TaskHandler beans for these commands.
 
  3.2 5xx logging is already done by framework. Hence application doesn't need to log 5xx service failures (say from within DataSource).
+
+4. AbstractDataSource and AbstractFilter no longer have getId(), getName(), getVersion(), getDescription() and getShortDescription() methods. Therefore, all DataSources and Filters need to have @Name, @Version and @Description annotations to provide meta information about the respective classes. This is enforced to fail startup if any such class is missing these annotations.
+
+5. AbstractDataType has been removed. Every class extending AbstractDataType needs to implement DataType instead, please use @Name, @Version and @Description to provide meta information about the classes.
