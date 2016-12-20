@@ -17,3 +17,5 @@
 4. AbstractDataSource and AbstractFilter no longer have getId(), getName(), getVersion(), getDescription() and getShortDescription() methods. Therefore, all DataSources and Filters need to have @Name, @Version and @Description annotations to provide meta information about the respective classes. This is enforced to fail startup if any such class is missing these annotations.
 
 5. AbstractDataType has been removed. Every class extending AbstractDataType needs to implement DataType instead, please use @Name, @Version and @Description to provide meta information about the classes.
+
+6. maxConnections is no more supported in SinglePoolHttpTaskHandler. This is rather automatically inferred from concurrency.
