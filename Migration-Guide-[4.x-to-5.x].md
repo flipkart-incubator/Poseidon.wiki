@@ -6,7 +6,7 @@
 
  1.2 Exclude all logback from application dependencies as log4j2 replaces logback.
 
-2. To avoid serialization and de-serialization within runtime, TaskHandler's execute() and TaskRequestWrapper's contracts were changed in phantom 3.x. Hence params is a Map<String, Object> instead of Map<String, String>. If there are any custom TaskHandlers written within application, signature has to be changed.
+2. To avoid serialization and de-serialization within runtime, TaskHandler's execute() and TaskRequestWrapper's contracts were changed in phantom 3.x. Hence params is a ```Map<String, Object>``` instead of ```Map<String, String>```. If there are any custom TaskHandlers written within application, signature has to be changed.
 
 3. 5xx errors from HTTP upstreams are treated as hystrix command failures. This has two implications
 
