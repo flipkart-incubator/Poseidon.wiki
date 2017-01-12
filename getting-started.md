@@ -1,4 +1,6 @@
-# Getting Started (WIP)
+# Getting Started
+
+A sample application is available [here](https://github.com/flipkart-incubator/Poseidon/tree/master/sample#poseidon-sample).
 
 An application developer has to implement the following components.
 
