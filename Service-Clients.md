@@ -13,5 +13,6 @@ We also wanted service owners to define their contracts explicitly in a centrali
 Hence we decided to declare service client contracts (including request, response objects) in a language neutral way. Poseidon comes with code generator that reads these declarations and generates interfaces, implementations, request and response objects (in Java for now). The generated implementation is highly opinionated (in terms of using Phantom, JSON serialization over HTTP with connection pooling, request caching etc) and closed for modifications. Standard configurations like actual end points, concurrency, connection pool size etc can be specified at runtime.
 
 **How is service client defined?**
+
 A sample service client is defined [here](https://github.com/flipkart-incubator/Poseidon/blob/master/sampleSC/src/main/resources/idl/service/SampleService.json) using a custom [JSON Schema](https://github.com/flipkart-incubator/Poseidon/blob/master/service-clients-gen/src/main/java/com/flipkart/poseidon/serviceclients/idl/pojo/ServiceIDL.java)
  
